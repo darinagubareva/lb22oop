@@ -1,0 +1,32 @@
+﻿<Window x:Class="lb22oop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:lb22oop"
+        Title="WPF текстовий редактор" Height="600" Width="900">
+    <DockPanel>
+        <ToolBar DockPanel.Dock="Top">
+            <Button Content="Новий" Click="New_Click"/>
+            <Button Content="Відкрити" Click="Open_Click"/>
+            <Button Content="Зберегти" Click="Save_Click"/>
+            <Separator/>
+
+            <ToggleButton Name="btnBold" Content="B" FontWeight="Bold" Click="Bold_Click"/>
+            <ToggleButton Name="btnItalic" Content="I" FontStyle="Italic" Click="Italic_Click"/>
+            <ToggleButton Name="btnUnderline" Content="U" Click="Underline_Click"/>
+            <Separator/>
+
+            <ComboBox Name="cmbFontFamily" Width="170" SelectionChanged="FontFamily_Changed"/>
+            <ComboBox Name="cmbFontSize" Width="70" IsEditable="True" TextBoxBase.TextChanged="FontSize_Changed"/>
+            <Separator/>
+
+            <Button Content="Ліворуч" Click="AlignLeft_Click"/>
+            <Button Content="Центр" Click="AlignCenter_Click"/>
+            <Button Content="Праворуч" Click="AlignRight_Click"/>
+            <Separator/>
+
+            <Button Content="Зображення" Click="Image_Click"/>
+        </ToolBar>
+
+        <TabControl Name="tabDocuments"/>
+    </DockPanel>
+</Window>
